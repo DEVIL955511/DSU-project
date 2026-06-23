@@ -1,0 +1,1 @@
+To build a high-performance network monitoring system in C++ that efficiently tracks connectivity between servers, detects network cycles, and manages dynamic infrastructure changes in near-constant time.
